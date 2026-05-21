@@ -68,7 +68,7 @@ class RevenueChart extends StatelessWidget {
                       FlSpot(6, 550),
                     ],
                     isCurved: true,
-                    color: Colors.green,
+                    color: Colors.purpleAccent,
                     barWidth: 3,
                     belowBarData: BarAreaData(show: false),
                   ),
@@ -82,7 +82,7 @@ class RevenueChart extends StatelessWidget {
             children: [
               _buildLegend('Website', Colors.blue),
               const SizedBox(width: 16),
-              _buildLegend('Application', Colors.green),
+              _buildLegend('Application', Colors.purpleAccent),
             ],
           ),
         ],

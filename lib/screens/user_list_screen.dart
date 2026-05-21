@@ -322,7 +322,7 @@ class _UserListScreenState extends State<UserListScreen> {
                                           ),
                                           decoration: BoxDecoration(
                                             color: user.type == 'Done'
-                                                ? Colors.green
+                                                ? Colors.blue
                                                 : Colors.red,
                                             borderRadius: BorderRadius.circular(
                                               16,

@@ -11,7 +11,7 @@ class TopStats extends StatelessWidget {
         'value': '\$62,839',
         'change': '+16%',
         'icon': Icons.attach_money,
-        'color': Colors.green,
+        'color': Colors.blue,
       },
       {
         'title': 'Total Transactions',
@@ -25,7 +25,7 @@ class TopStats extends StatelessWidget {
         'value': '43,456',
         'change': '+0.4%',
         'icon': Icons.people,
-        'color': Colors.orange,
+        'color': Colors.blue,
       },
     ];
     return Row(
@@ -73,7 +73,7 @@ class TopStats extends StatelessWidget {
                   'Last 24 hours • ${stat['change']}',
                   style: TextStyle(
                     color: (stat['change'] as String).contains('+')
-                        ? Colors.green
+                        ? Colors.lightBlue
                         : Colors.red,
                     fontSize: 12,
                   ),

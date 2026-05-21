@@ -4,9 +4,9 @@ class CountryStats extends StatelessWidget {
   const CountryStats({super.key});
 
   final List<String> countries = const [
-    'United States',
-    'Turkey', 
-    'Argentina',
+    'LUANGPRABANG',
+    'VIENTIANE', 
+    'PAKSE',
   ];
 
   @override
@@ -34,8 +34,8 @@ class CountryStats extends StatelessWidget {
                   const SizedBox(width: 8),
                   Text(country),
                   const Spacer(),
-                  const Icon(Icons.trending_up, size: 16, color: Colors.green),
-                  const Text(' 12%'),
+                  const Icon(Icons.trending_up, size: 23, color: Colors.blue),const SizedBox(width: 8),
+                  const Text(' 23%'),
                 ],
               ),
             );

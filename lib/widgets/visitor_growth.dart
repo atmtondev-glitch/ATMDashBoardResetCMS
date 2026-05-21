@@ -7,8 +7,8 @@ class VisitorGrowth extends StatelessWidget {
   Widget build(BuildContext context) {
      final visitorClasses = [
       {'name': 'Class A', 'count': '15,045', 'color': Colors.blue},
-      {'name': 'Class B', 'count': '9,105', 'color': Colors.green},
-      {'name': 'Class C', 'count': '17,225', 'color': Colors.orange},
+      {'name': 'Class B', 'count': '9,105', 'color': Colors.red},
+      {'name': 'Class C', 'count': '17,225', 'color': Colors.purpleAccent},
     ];
     return Container(
       padding: const EdgeInsets.all(20),
